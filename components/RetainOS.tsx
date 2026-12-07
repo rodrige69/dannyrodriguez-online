@@ -10,11 +10,11 @@ export default function RetainOS() {
           </div>
           <h2 className="build-name reveal delay-1">RetainOS</h2>
           <p className="build-desc reveal delay-1">
-            Retention infrastructure for businesses where the second visit matters more than the
-            first.
+            RetainOS helps local service businesses bring clients back with automated reminders
+            and rewards for repeat visits and referrals.
           </p>
           <div className="retain-signal">
-            <div className="signal-id reveal delay-1">Client 0472</div>
+            <div className="signal-id reveal delay-1">Example client</div>
             <div className="signal-row reveal" style={{ transitionDelay: "0.4s" }}>
               <span className="signal-label">Last visit</span>
               <span className="signal-value">63 days</span>
@@ -27,6 +27,11 @@ export default function RetainOS() {
               <span className="signal-flag-dot" />
               Return Risk Detected
             </div>
+          </div>
+          <div className="btn-group reveal delay-1">
+            <a href="https://www.retainos.co/" className="btn btn-secondary">
+              Explore RetainOS
+            </a>
           </div>
         </div>
       </div>
