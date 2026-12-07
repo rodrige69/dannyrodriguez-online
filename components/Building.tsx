@@ -12,6 +12,23 @@ export default function Building() {
         <div className="build-row build-row-secondary reveal delay-1">
           <div className="build-status">
             <span className="status-rule status-rule-cyan" />
+            <span className="status-text">Live publication</span>
+          </div>
+          <h3 className="build-name">La Empresa que Viene</h3>
+          <p className="build-desc">
+            My Spanish-language publication on how business leaders make decisions about AI,
+            technology, and change.
+          </p>
+          <div className="btn-group">
+            <a href="https://www.laempresaqueviene.com/" className="btn btn-secondary">
+              Visit La Empresa que Viene
+            </a>
+          </div>
+        </div>
+
+        <div className="build-row build-row-secondary reveal delay-1">
+          <div className="build-status">
+            <span className="status-rule status-rule-cyan" />
             <span className="status-text">Active</span>
           </div>
           <h3 className="build-name">AI Operations / Hermes</h3>
